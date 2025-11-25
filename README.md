@@ -1,0 +1,2 @@
+# luxjisungalmira
+suka jisung
